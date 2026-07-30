@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="preconnect" href="https://securepubads.g.doubleclick.net">
+    <link rel="preconnect" href="https://d5nxst8fruw4z.cloudfront.net">
+    <script type="text/javascript">
+    window.dataLayer = window.dataLayer || []
+    const userId = ""
+    window.dataLayer = window.dataLayer || []
+    const pageType = "article"
+    let contentPage = getContentPage(pageType)
+    dataLayer.push({
+        user_id: userId,
+        content_group: contentPage
+    });
+    localStorage.setItem('content_group', contentPage);
+
+    function getContentPage(){
+        let contentPage
+        switch (pageType) {
+        case 'home':
+            const actionPage = ""
+            if(actionPage == 'index'){
+                contentPage = "Homepage"
+            } else {
+                contentPage = "Page"
+            }
+            break;
+        case 'tags':
+            contentPage = "Tag Page"
+            break;
+        case 'komunitas/topics':
+        case 'komunitas/discussions':
+            contentPage = "Komunitas Page"
+            break;
+        case 'categories':
+            //Hidup Sehat Page, Keluarga Page and Kesehatan Page for index page
+            contentPage = 'Hidup Sehat'
+            break;
+        case 'article':
+            //Hidup Sehat Page, Keluarga Page and Kesehatan Page for article page
+            contentPage = 'Hidup Sehat' + " Page"
+            break;
+        case 'disease':
+            contentPage = "Disease Page"
+            break;
+        case 'drugs':
+            contentPage = "Drug Page"
+            break;
+        case 'komunitas/users':
+            contentPage = "Profile Page"
+            break;
+        default:
+            contentPage = "Page"
+            break;
+        }
+        return contentPage
+    }
+</script>
+
+<script defer type="text/javascript" src="https://static.criteo.net/js/ld/ld.js" defer></script>
+<script defer>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.defer=true;j.src=   
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-52W4MMF');</script>
+
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+
+    <title>10 Makanan Sehat untuk Diet yang Lezat dan Bergizi - Alodokter</title>
+    <meta http-equiv="Pragma" content="public">
+    <meta http-equiv="Cache-Control" content="public">
+
+    <link rel="preload" href="/assets/lato/Lato-Regular-983b0caf336e8542214fc17019a4fc5e0360864b92806ca14d55c1fc1c2c5a0f.woff2" as="font" crossorigin>
+    <link rel="preload" href="/assets/lato/Lato-Bold-ae88fc0d7a961832f809527d30bd3983a6866d42f66a56ade23f543681594db6.woff2" as="font" crossorigin>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <style>
+    html, body {
+        margin: 0 auto;
+        font-family: "Lato", sans-serif;
+        font-size: 16px;
+        color: #3b3738;
+        line-height: 1.44;
+        font-weight: 400;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        text-rendering: optimizeLegibility;
+        -moz-font-feature-settings: "liga" on;
+      }
+
+    input{
+       font-family: "Lato", sans-serif;
+    }
+
+      ::placeholder {
+        color: #dadee4;
+      }
+
+      /* GLOBAL CSS */
+      .container-fluid {
+        width: 1340px;
+        margin: 0 auto;
+        padding: 0;
+      }
+
+      blockquote {
+        box-sizing: border-box;
+        margin: 1.5em 0px;
+        padding: 0 8px;
+        border-left: 4px solid #3570d2;
+        font-weight: bold;
+      }
+
+      .container {
+        width: 1000px;
+        margin: 0 auto;
+        padding: 0;
+        display:flex;
+        justify-content: space-between;
+      }
+
+      .main-container {
+        width: 667px;
+        margin: 0;
+        padding: 0;
+        display: inline-block;
+        padding-top: 45px;
+      }
+
+      .side-container {
+        width: 300px;
+        margin: 0;
+        padding: 0;
+        display: inline-block;
+        padding-top: 45px;
+      }
+
+      .dfp-container {
+        margin-bottom: 20px;
+      }
+
+      .adunit {
+          margin-bottom: 20px;
+        }
+
+      .post-content {
+        line-height: 1.75;
+      }
+
+      a {
+          text-decoration: none;
+      }
+
+      .post-content a {
+          color: #3570d2;
+        }
+
+        p {
+          font-size: 16px;
+          margin: 10px 0;
+        }
+
+        h3 {
+          font-size: 17px;
+          font-weight: bold;
+          font-style: normal;
+          font-stretch: normal;
+          line-height: 1.32;
+          letter-spacing: -0.3px;
+          margin-top: 32px;
+          margin-bottom: 0;
+        }
+
+        h4 {
+          font-size: 17px;
+          font-weight: bold;
+          font-style: normal;
+          font-stretch: normal;
+          line-height: 1.32;
+          letter-spacing: -0.3px;
+          margin-top: 32px;
+          margin-bottom: 0;
+        }
+
+      .post-index-title{color:#000;}
+      .tag-label {
+        position: absolute;
+        padding: 0 10px;
+        border-radius: 10.5px;
+        color: #FFFFFF;
+        max-width: 100px;
+        height:21px;
+        text-align: center;
+        font-size: 12px;
+        line-height: 21px;
+      }
+
+      .tag-block { position: relative !important; margin: 0 0 10px 0; }
+        .label-keluarga { background-color: #6ACB02; }
+        .label-hidup-sehat { background-color: #DAB300; }
+        .label-kesehatan { background-color: #F85B06; }
+        .label-blue { background-color: #3570d2; }
+        .text-blue {color: #3570d2;}
+        .text-light-grey {color: #9e9e9e;}
+        .check {width: 14px;height: 14px;object-fit: contain;}
+
+      .tag-label-container {
+        height: 21px;
+        margin: 0 0 16px;
+      }
+
+      .title-tag-container {
+        margin-bottom: 17px;
+        color: #000000;
+      }
+
+      .title-tag-container h1 {
+        margin: 10px 0;
+        font-size: 24px;
+      }
+
+      .date-article {
+        margin-top: 11px;
+        height: 23px;
+        font-size: 14px;
+        font-weight: normal;
+        font-style: normal;
+        font-stretch: normal;
+        line-height: 1.92;
+        letter-spacing: normal;
+        color: #434343;
+        margin-bottom: 8px;
+      }
+
+      .share-button-container {
+        margin: 17px 0;
+      }
+
+      .share-button a {
+        text-decoration: none;
+      }
+
+      .share-button img {
+        margin-right: 10px;
+      }
+
+      .post-detail-container {
+        margin-bottom: 25px;
+        position: relative;
+      }
+
+      .post-detail-container iframe{
+        width: 100%;
+        height: 375px;
+      }
+
+      .post-detail-container img{
+        max-width: 667px;
+        height: auto;
+      }
+      h1{margin: 10px 0;}
+      .label-keluarga { background-color: #6ACB02; }
+      .label-hidup-sehat { background-color: #DAB300; }
+      .label-kesehatan { background-color: #F85B06; }
+      .label-blue { background-color: #3570d2; }
+
+      .adunit {
+        margin-bottom: 20px;
+	}
+
+    .related-doctor {
+      margin: 20px 0;
+      width: 300px;
+    }
+      .related-doctor h3 {
+        font-size: 24px;
+        font-weight: 900;
+        font-style: normal;
+        font-stretch: normal;
+        line-height: 1.42;
+        letter-spacing: normal;
+        color: #000000;
+        margin-top: 0;
+        margin-bottom: 12px;
+      }
+
+      /* table style */
+      table td {
+          border-top: 1px solid #ddd;
+          padding: 6px 10px 6px 0;
+      }
+      .h2-related{
+        font-size: 24px;
+        font-weight: 900;
+        font-style: normal;
+        font-stretch: normal;
+        line-height: 1.42;
+        letter-spacing: normal;
+        color: #000000;
+        margin-top: 20px;
+        margin-bottom: 12px;
+      }
+      .h2-related-article{
+        font-size: 24px;
+        font-weight: bold;
+        font-style: normal;
+        font-stretch: normal;
+        line-height: 1.32;
+        letter-spacing: -0.3px;
+        margin: 0;
+        margin-bottom: 20px;
+        color: #000;
+      }
+      .hide{display: none;}
+
+      .wall-container {
+        bottom: 0px;
+        position: absolute;
+        width: 100%;
+        padding: 102px 0 50px 0;
+        text-align: center;
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0) -36.19%, #FFFFFF 26.05%);
+      }
+      .wall-container p {
+        font-size: 18px;
+        font-weight: 600;
+        color: #424242;
+        margin: 0;
+      }
+      .wall-container .button {
+        display: block;
+        width: 264px;
+        height: 44px;
+        line-height: 44px;
+        color: #FFFFFF;
+        font-size: 16px;
+        font-weight: 600;
+        margin: auto;
+        background-color: #3570D2;
+        border: 0;
+        border-radius: 5px;
+        text-decoration: none;
+        text-align: center;
+        margin-top: 24px;
+      }
+
+      .grecaptcha-badge { visibility: hidden; }
+</style>
+
+    <!-- CSS -->
+
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, maximum-scale=5" >
+<!-- Favicon -->
+<link rel="shortcut icon" type="image/x-icon" href="/assets/favicon-73b49b1e9302b388560f5836153dcf6a1ec42c607c96fc65d5b29e773c85374a.ico" />
+<link rel="icon" type="image/png" href="/assets/favicon-48x48-fe366add8379860e5ee5041f0b6b9745ff450a945001d5f04fd8a0d706837ea6.png" sizes="48x48" />
+<link rel="apple-touch-icon" type="image/png" href="/assets/apple-touch-icon-fbe9a22f2fc74b52818c962ab91b40031f1e6dd2d614f376eb1efcc03c5bba0b.png" sizes="192x192" />
+
+<meta name="apple-mobile-web-app-title" content="Alodokter">
+<meta name="application-name" content="Alodokter">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="apple-mobile-web-app-status-bar-style" content="#3973cf">
+<meta name="theme-color" content="#3973cf">
+
+<meta name="alexaVerifyID" content="n_Kykr_OZlOYYRDisl_bHGZYccc">
+<meta name="google-site-verification" content=j8xshrH7uBo3AEjk-HfjufpapvzwkNHw57NXFN3G07Y>
+<meta name="msvalidate.01" content=C233DAA628883F2DD70CD54C789D0494>
+<meta name="postid" content="308061">
+<meta name="posttype" content="post">
+<meta name="remarketing_tags" content="diet, nutrisi">
+<meta name="wellness_card" content="false">
+<meta name="criteo_account" content="62444">
+<meta name="description" content="Makanan sehat untuk diet sangat mudah didapatkan di pasar tradisional hingga supermarket. Berbagai makanan tersebut mengandung beragam nutrisi yang tidak hanya baik untuk menurunkan berat badan," />
+<meta name="keywords" content="alodokter, kesehatan, medis, penyakit, komunitas kesehatan, dokter, konsultasi kesehatan, informasi kesehatan, komunitas, diskusi kesehatan, hidup sehat, diet, nutrisi" />
+<meta name="facebook-domain-verification" content="v9k4b24zt24dxdo39v3ab3gnt5ns5b" />
+
+<meta property="fb:app_id" content="331705120345014" />
+<meta property="og:site_name" content="Alodokter" />
+<meta property="og:type" content="post" />
+<meta property="og:title" content="10 Makanan Sehat untuk Diet yang Lezat dan Bergizi" />
+<meta property="og:url" content="https://www.alodokter.com/makanan-sehat-untuk-diet-yang-lezat-dan-bergizi" />
+<meta property="og:description" content="Makanan sehat untuk diet sangat mudah didapatkan di pasar tradisional hingga supermarket. Berbagai makanan tersebut mengandung beragam nutrisi yang tidak hanya baik untuk menurunkan berat badan," />
+
+<meta property="og:locale" content="en_US" />
+<meta property="og:updated_time" content="2024-09-25T08:19:05+07:00" />
+<meta property="og:image" itemprop="image" content="https://res.cloudinary.com/dk0z4ums3/image/upload/v1609391306/attached_image/makanan-sehat-untuk-diet-yang-lezat-dan-bergizi.jpg" />
+
+<meta property="og:image:width" content="650" />
+<meta property="og:image:height" content="433" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="article:published_time" content="2024-06-27T09:00:00+07:00" />
+<meta property="article:modified_time" content="2024-09-25T08:19:05+07:00" />
+<meta property="article:author" content="https://www.alodokter.com/author/ariesta_alo/" />
+<meta property="article:publiher" content="https://www.alodokter.com/" />
+<meta property="article:section" content="Hidup Sehat" />
+<meta property="article:tag" content="hidup sehat" />
+<!-- default -->
+<meta property="article:tag" content="alodokter" />
+<meta property="article:tag" content="kesehatan"/>
+<meta property="article:tag" content="medis" />
+<meta property="article:tag" content="penyakit" />
+<meta property="article:tag" content="komunitas kesehatan" />
+<meta property="article:tag" content="dokter" />
+<meta property="article:tag" content="konsultasi kesehatan" />
+<meta property="article:tag" content="informasi kesehatan" />
+
+
+<meta property="article:tag" content="diet" />
+<meta property="article:tag" content="nutrisi" />
+
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="10 Makanan Sehat untuk Diet yang Lezat dan Bergizi" />
+<meta name="twitter:description" content="Makanan sehat untuk diet sangat mudah didapatkan di pasar tradisional hingga supermarket. Berbagai makanan tersebut mengandung beragam nutrisi yang tidak hanya baik untuk menurunkan berat badan," />
+<meta name="twitter:image:src" content="https://res.cloudinary.com/dk0z4ums3/image/upload/v1609391306/attached_image/makanan-sehat-untuk-diet-yang-lezat-dan-bergizi.jpg" />
+<meta name="twitter:image:width" content="650" />
+<meta name="twitter:image:height" content="433" />
+
+    <link rel="alternate" href="android-app://com.alodokter.android/http/www.alodokter.com/makanan-sehat-untuk-diet-yang-lezat-dan-bergizi">
+<link rel='canonical' href='https://www.alodokter.com/makanan-sehat-untuk-diet-yang-lezat-dan-bergizi' />
+<meta name="referer" content="http://www.google.com" />
+<meta name="platform" content="Desktop" />
+<meta name="recaptcha-site-key" content="6Ldg7gQhAAAAAN8ebL4Gr-hTid51r0i9BpsdaEWE" />
+
+            <script src="https://www.google.com/recaptcha/enterprise.js?render=6Ldg7gQhAAAAAN8ebL4Gr-hTid51r0i9BpsdaEWE"></script>
+        
+
+
+    <meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="uQejF/KQA11oQCTJEEfgkW+HLTUMY8MNaZYzpksX2DyfOaSYvg36LxZt1d2Mjd5ZWwEt3whU66qM92ZrgdvhiA==" />
+
+    <!-- Facebook Pixel Code -->
+    
+    <script>
+    setTimeout(function(){
+        !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+            n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+            n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+            t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+        (window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '948327898593359');
+        fbq('track', "PageView");
+    }, 3500);
+    </script>
+    <!-- <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=948327898593359&ev=PageView&noscript=1"/></noscript> -->
+    <!-- End Facebook Pixel Code -->
+
+    <!-- GA -->
+    <script type='text/javascript'>
+        function initExperiment(ExperimentID, callback){if (!ExperimentID){return callback(null);}var r=false; var s=document.createElement('script'); s.type='text/javascript'; s.src='//www.google-analytics.com/cx/api.js?experiment='+ExperimentID; s.onload=function(){if (!r && (!this.readyState || this.readyState=='complete')){r=true; callback(cxApi.chooseVariation());}else{callback(null)}}; s.onerror=function(){callback(null)}; var t=document.getElementsByTagName('script')[0]; t.parentNode.insertBefore(s, t);}
+        (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+        (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+        m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+        })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+        ga('create', 'UA-52179504-1', 'alodokter.com');
+        ga('require', 'displayfeatures');
+
+        var typePage = 'article';
+        if (typePage == 'article') {
+            window.GAPageType = 'Article';
+            ga('set', 'contentGroup1', 'Article Page');
+        } else if (typePage == 'komunitas/topics' || typePage == 'komunitas/discussions') {
+            window.GAPageType = 'Komunitas';
+            ga('set', 'contentGroup1', 'Komunitas Page');
+        } else if (typePage == 'disease') {
+            window.GAPageType = 'Diseases';
+            ga('set', 'contentGroup1', 'Disease Page');
+        } else if (typePage == 'drugs') {
+            window.GAPageType = 'Drugs';
+            ga('set', 'contentGroup1', 'Drug Page');
+        } else {
+            window.GAPageType = 'General';
+        }
+        ga('set','contentGroup2', "June 2024");
+        ga('set','contentGroup3', "Ariesta Noer Asri Preafitrially");
+        ga('set','dimension1', "diet, nutrisi");
+        initExperiment(window.ExperimentID, function(variation) {
+            if (variation !== null) {
+                window.ExperimentReady = true;
+                window.ExperimentVariation = variation;
+                ga('set', 'expId', window.ExperimentID);
+                ga('set', 'expVar', window.ExperimentVariation);
+            }
+            ga('send', 'pageview');
+            ga('send', 'event', 'Scroll Depth', GAPageType, '0%');
+        });
+    </script>
+    <!-- GA -->
+
+    <!-- Google Tag -->
+    <script type='text/javascript'>
+        var googletag = googletag || {};
+        googletag.cmd = googletag.cmd || [];
+    </script>
+    <script async="async" src="https://securepubads.g.doubleclick.net/tag/js/gpt.js"></script>
+    <!-- Google Tag -->
+
+    <script async src="//alodokter.api.useinsider.com/ins.js?id=10005708"></script>
+</head>
+<body>
+    <!-- HEADER -->
+    
+    <top-navbar-view id="top-navbar-view"
+        user-photo=""
+        is-show-kemenkes ="{&quot;kemenkes_partnership&quot;:true,&quot;kemenkes_top_bar_desktop&quot;:&quot;https://res.cloudinary.com/dk0z4ums3/image/upload/f_auto,q_auto/v1634020083/aloweb_assets/logo-header.png&quot;,&quot;kemenkes_bottom_banner_desktop&quot;:&quot;https://res.cloudinary.com/dk0z4ums3/image/upload/f_auto,q_auto/v1730097699/setting/1730097698.png&quot;,&quot;kemenkes_top_bar_mobile&quot;:&quot;https://res.cloudinary.com/dk0z4ums3/image/upload/f_auto,q_auto/v1634020083/aloweb_assets/logo-header.png&quot;,&quot;kemenkes_bottom_banner_mobile&quot;:&quot;https://res.cloudinary.com/dk0z4ums3/image/upload/f_auto,q_auto/v1730097809/setting/1730097808.png&quot;}"
+        user-login=""
+        user-fullname=""
+        total-notif="0"
+        doctor-editor-link=""
+        user-link=""
+            show-hide-menu="{&quot;web_show_top_navbar_aloproteksi&quot;:true,&quot;web_show_top_navbar_aloshop&quot;:true,&quot;web_show_top_navbar_caridokter&quot;:true,&quot;web_show_top_navbar_hidupsehat&quot;:true,&quot;web_show_top_navbar_infokesehatan&quot;:true,&quot;web_show_top_navbar_keluarga&quot;:true,&quot;web_show_top_navbar_kesehatan&quot;:true,&quot;web_show_top_navbar_obat&quot;:true,&quot;web_show_top_navbar_penyakit&quot;:true,&quot;web_show_top_navbar_tanyadokter&quot;:true,&quot;web_show_top_navbar_alochoice&quot;:true}"
+            pdpa-content="{&quot;title&quot;:&quot;Perlindungan Data Anda yang Utama Bagi Kami&quot;,&quot;description&quot;:&quot;Saya telah memercayakan informasi untuk disimpan \u0026 digunakan. Keamanan data terlindungi sesuai \u003ca href=&#39;/syarat-dan-ketentuan&#39; target=&#39;_blank&#39;\u003e\u003cb\u003eSyarat \u0026 Ketentuan\u003c/b\u003e\u003c/a\u003e serta \u003ca href=&#39;/privasi&#39; target=&#39;_blank&#39;\u003e\u003cb\u003ePrivasi Alodokter\u003c/b\u003e\u003c/a\u003e&quot;,&quot;error_text&quot;:&quot;Klik centang untuk menyetujui Syarat Ketentuan dan Aturan Privasi ALODOKTER&quot;}"
+    ></top-navbar-view>
+
+    <!-- HEADER -->
+
+    <div class="content">
+        <sub-navbar-left></sub-navbar-left>
+
+        <div class="content-inner">
+            <div class="container">
+                <script type='text/javascript'>
+    googletag.cmd.push(function() {
+        googletag.defineSlot('/38162042/d_article_sidebar_300x600', [300, 600], 'div-gpt-ad-1428907644705-1').addService(googletag.pubads());
+        googletag.defineSlot('/38162042/dekstop_article_sidebar_middle_300x350', [300, 250], 'div-gpt-ad-1441719271128-0').addService(googletag.pubads());
+        googletag.defineSlot('/38162042/d_article_inside_below_600x250', [[600, 250],[336,280],[300,250]], 'div-gpt-ad-1450067495602-0').addService(googletag.pubads());
+        googletag.defineSlot('/38162042/d_article_content_middle_html_video',  [[400, 300],[336,280],[300,250]], 'div-gpt-ad-1483928814775-0').addService(googletag.pubads());
+        googletag.pubads().enableAsyncRendering();
+        googletag.pubads().collapseEmptyDivs();
+        googletag.enableServices();
+    });
+</script>
+<!-- MAIN CONTAINER -->
+<div class="main-container">
+<link-button-corona
+        widget-image="https://res.cloudinary.com/dk0z4ums3/image/upload/f_auto,q_auto/v1699413839/setting/1699413837.gif"
+        href="https://alodokter.onelink.me/1997390319/5c20772d"
+    widget-floating-type="article"
+></link-button-corona>
+
+  <div class="title-tag-container">
+   <div class="tag-label-container">
+     <a href="/hidup-sehat">
+       <div class="tag-label label-hidup-sehat">Hidup Sehat</div>
+     </a>
+   </div>
+   <h1 id="post_title">10 Makanan Sehat untuk Diet yang Lezat dan Bergizi</h1>
+  <!--  <div class="date-article">
+     25 September 2024, 08:19
+   </div> -->
+  </div>
+
+  <share-button></share-button>
+
+  <div class="post-detail-container">
+   <div id="postContent" data-id="578c8cc9bede326931a30ee9" class="post-content">
+    <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd">
+<html><body>
+<p><b>Makanan sehat untuk diet sangat mudah didapatkan di pasar tradisional hingga supermarket. Berbagai makanan tersebut mengandung beragam nutrisi yang tidak hanya baik untuk menurunkan berat badan, tetapi juga menjaga kesehatan secara keseluruhan.</b></p>
+<p><span style="font-weight: 400;">Guna memperoleh </span><a href="https://www.alodokter.com/menjaga-berat-badan-ideal-dengan-makanan-rendah-kalori" target="_blank"><span style="font-weight: 400;">berat badan ideal</span></a><span style="font-weight: 400;"> yang stabil dan tahan lama, Anda tidak disarankan melakukan diet dengan cara mengurangi asupan kalori secara berlebihan. Idealnya, diet sehat dilakukan dengan mengurangi sekitar 500 kalori dari </span><a href="https://www.alodokter.com/cari-tahu-kebutuhan-kalori-per-hari-untuk-menurunkan-berat-badan" target="_blank"><span style="font-weight: 400;">kebutuhan kalori harian</span></a><span style="font-weight: 400;"> tubuh.</span></p>
+<p><img class="alignnone size-full wp-image-308064" src="https://res.cloudinary.com/dk0z4ums3/image/upload/v1609391305/attached_image/makanan-sehat-untuk-diet-yang-lezat-dan-bergizi-0-alodokter.jpg" alt="10 Makanan Sehat untuk Diet yang Lezat dan Bergizi - Alodokter" width="650" height="431"></p>
+<p><span style="font-weight: 400;">Tak hanya itu, <a href="https://www.alodokter.com/pilihan-makanan-untuk-diet-yang-mengenyangkan" target="_blank">makanan sehat untuk diet</a> yang Anda konsumsi juga harus mengandung ragam nutrisi dasar yang diperlukan oleh tubuh untuk tetap berfungsi dengan baik.</span></p>
+<h3><b>Berbagai Macam Makanan Sehat untuk Diet</b></h3>
+<p><span style="font-weight: 400;">Berikut ini adalah beberapa jenis makanan berbagai jenis makanan sehat untuk diet yang bisa Anda konsumsi:</span></p>
+<h4><b>1. Buah</b></h4>
+<p><span style="font-weight: 400;">Buah, terutama yang memiliki kadar air dan serat tinggi, seperti pisang, stroberi, </span><a href="https://www.alodokter.com/manis-dan-bernutrisi-jangan-lewatkan-manfaat-semangka" target="_blank"><span style="font-weight: 400;">semangka</span></a><span style="font-weight: 400;">, dan apel, dapat membuat Anda merasa kenyang, sehingga mencegah Anda makan berlebihan. Kandungan </span><a href="https://www.alodokter.com/kenali-beragam-vitamin-dan-mineral-yang-penting-untuk-kesehatan" target="_blank"><span style="font-weight: 400;">vitamin dan mineral</span></a><span style="font-weight: 400;"> yang ada di dalamnya pun baik untuk memenuhi asupan nutrisi tubuh. </span></p>
+<p><span style="font-weight: 400;">Anda dapat mengonsumsi makanan sehat untuk diet ini dengan berbagai cara, misalnya dimakan langsung, diolah menjadi jus atau </span><i><span style="font-weight: 400;">smoothie</span></i><span style="font-weight: 400;">, dan dicampur menjadi salad buah. Namun, pastikan Anda tidak mengolah buah-buahan tersebut dengan tambahan gula.</span></p>
+<h4><b>2. Sayuran</b></h4>
+<p><span style="font-weight: 400;">Selain buah, </span><a href="https://www.alodokter.com/5-pilihan-terbaik-sayuran-untuk-diet" target="_blank"><span style="font-weight: 400;">sayuran</span></a><span style="font-weight: 400;"> seperti brokoli, bayam, </span><a href="https://www.alodokter.com/manfaat-kembang-kol-ternyata-tidak-sepucat-warnanya" target="_blank"><span style="font-weight: 400;">kembang kol</span></a><span style="font-weight: 400;">, dan wortel, juga termasuk ke dalam makanan sehat untuk diet. Sayuran tersebut rendah kalori dan tinggi serat yang dapat membuat Anda merasa kenyang lebih lama, sehingga bisa mengontrol nafsu makan.</span></p>
+<p><span style="font-weight: 400;">Untuk menikmati sayur-sayuran tersebut, Anda bisa mengonsumsinya sebagai tambahan dalam salad atau </span><i><span style="font-weight: 400;">smoothie </span></i><span style="font-weight: 400;">dan mengukus atau menumisnya sebagai lauk.</span></p>
+<h4><b>3. Ikan </b></h4>
+<p><span style="font-weight: 400;">Ikan merupakan makanan yang kaya akan kandungan nutrisi, mulai dari protein, </span><a href="https://www.alodokter.com/memenuhi-kebutuhan-omega-3-sesuai-usia-dari-beragam-makanan" target="_blank"><span style="font-weight: 400;">asam lemak omega-3</span></a><span style="font-weight: 400;">, hingga vitamin serta mineral, seperti vitamin D dan selenium. Kombinasi nutrisi ini membuat ikan memiliki banyak manfaat untuk kesehatan, termasuk menurunkan berat badan. </span></p>
+<p><span style="font-weight: 400;">Meski demikian, Anda sebaiknya membatasi konsumsi ikan dengan kandungan merkuri tinggi, seperti </span><a href="https://www.alodokter.com/ternyata-ikan-tuna-bisa-berbahaya" target="_blank"><span style="font-weight: 400;">ikan tuna</span></a><span style="font-weight: 400;"> dan ikan tongkol, sebanyak 150–300 gram setiap minggunya.  Sebagai alternatif, Anda juga dapat memilih ikan yang rendah merkuri, seperti ikan lele, ikan salmon, dan </span><a href="https://www.alodokter.com/menilik-beragam-manfaat-ikan-sarden-bagi-kesehatan" target="_blank"><span style="font-weight: 400;">ikan sarden</span></a><span style="font-weight: 400;">.</span></p>
+<h4><b>4. Kacang-kacangan </b></h4>
+<p><span style="font-weight: 400;">Salah satu tantangan yang umumnya sulit dilakukan saat diet adalah menghindari konsumsi camilan kurang sehat, seperti </span><a href="https://www.alodokter.com/jangan-lupa-diri-menikmati-gorengan" target="_blank"><span style="font-weight: 400;">gorengan</span></a><span style="font-weight: 400;">, keripik, dan permen. Tak hanya menggagalkan rencana diet, konsumsi camilan secara berlebihan juga dapat meningkatkan risiko terjadinya penyakit jantung, stroke, dan diabetes. </span></p>
+<p><span style="font-weight: 400;">Jika Anda merasa lapar dan ingin </span><i><span style="font-weight: 400;">ngemil</span></i><span style="font-weight: 400;">, coba pilih camilan yang sehat, seperti kacang almond, kacang tanah, dan </span><a href="https://www.alodokter.com/10-manfaat-kacang-kenari-dan-beragam-kandungan-di-dalamnya" target="_blank"><span style="font-weight: 400;">kacang kenari</span></a><span style="font-weight: 400;">. Berbagai makanan sehat untuk diet ini mengandung serat dan protein yang bisa membuat Anda kenyang lebih lama, sehingga dorongan untuk </span><i><span style="font-weight: 400;">ngemil </span></i><span style="font-weight: 400;">pun berkurang. </span></p>
+<h4><b>5. Cokelat hitam </b></h4>
+<p><span style="font-weight: 400;">Selain kacang-kacangan, Anda juga bisa memilih </span><a href="https://www.alodokter.com/kandungan-dan-manfaat-coklat-hitam-ini-sayang-dilewatkan" target="_blank"><span style="font-weight: 400;">cokelat hitam</span></a><span style="font-weight: 400;"> sebagai camilan diet yang menyehatkan. Cokelat hitam mampu meredam nafsu makan berlebih dengan cara mengurangi produksi hormon ghrelin, yaitu hormon penyebab munculnya rasa lapar. </span></p>
+<p><span style="font-weight: 400;">Meski demikian, makanan sehat untuk diet ini sebaiknya tidak dikonsumsi secara berlebihan. Pasalnya, meski tergolong lebih sehat dan dapat dikonsumsi sebagai camilan untuk diet, cokelat hitam memiliki kandungan kalori yang cukup tinggi. </span></p>
+<h4><b>6. Teh hijau</b></h4>
+<p><span style="font-weight: 400;">Beberapa penelitian membuktikan bahwa </span><a href="https://www.alodokter.com/memetik-manfaat-teh-hijau-untuk-kesehatan" target="_blank"><span style="font-weight: 400;">teh hijau</span></a><span style="font-weight: 400;"> mampu meningkatkan metabolisme tubuh dan pembakaran lemak menjadi lebih cepat, serta dapat menekan nafsu makan sehingga baik dikonsumsi saat diet.</span></p>
+<p><span style="font-weight: 400;">Namun, Anda sebaiknya tidak minum teh hijau secara berlebihan. Hal ini karena kandungan kafein di dalamnya dapat menyebabkan </span><a href="https://www.alodokter.com/insomnia" target="_blank"><span style="font-weight: 400;">insomnia</span></a><span style="font-weight: 400;">, sakit kepala, dan dada berdebar saat diminum secara berlebih.</span></p>
+<h4><b>7. Tahu tempe </b></h4>
+<p><span style="font-weight: 400;">Produk olahan kacang kedelai, seperti </span><a href="https://www.alodokter.com/manfaat-tahu-dan-resep-sehat-olahannya" target="_blank"><span style="font-weight: 400;">tahu</span></a><span style="font-weight: 400;"> dan </span><a href="https://www.alodokter.com/6-manfaat-tempe-untuk-kesehatan-yang-jarang-diketahui" target="_blank"><span style="font-weight: 400;">tempe</span></a><span style="font-weight: 400;">, merupakan sumber protein yang baik untuk mendukung keberhasilan program diet. Nutrisi dalam kedua makanan sehat untuk diet ini diketahui dapat membuat Anda merasa kenyang lebih lama dan tidak mudah lapar. </span></p>
+<p><span style="font-weight: 400;">Ada berbagai cara yang bisa Anda lakukan untuk mengolah kedua makanan ini, mulai dari dikukus, dipanggang, digoreng, hingga ditumis. </span></p>
+<h4><b>8. Telur</b></h4>
+<p><a href="https://www.alodokter.com/inilah-manfaat-telur-dan-cara-menyimpannya" target="_blank"><span style="font-weight: 400;">Telur</span></a><span style="font-weight: 400;">, terutama yang direbus, sering dijadikan dijadikan sebagai makanan sehat untuk diet. Makanan ini kaya akan protein yang dapat memberikan rasa kenyang lebih lama dan mencegah nafsu makan berlebih. </span></p>
+<p><span style="font-weight: 400;">Tidak hanya itu, telur juga memiliki </span><a href="https://www.alodokter.com/makanan-dengan-indeks-glikemik-rendah-belum-tentu-lebih-sehat" target="_blank"><span style="font-weight: 400;">indeks glikemik</span></a><span style="font-weight: 400;"> rendah. Itu artinya, telur tidak dapat menyebabkan lonjakan kadar gula darah secara mendadak sehingga aman dikonsumsi oleh Anda yang memiliki penyakit diabetes.</span></p>
+<h4><b>9. Kimchi</b></h4>
+<p><span style="font-weight: 400;">Makanan fermentasi asal korea ini juga merupakan makanan sehat untuk diet. Bahan-bahan yang digunakan untuk membuat </span><a href="https://www.alodokter.com/tak-hanya-lezat-kimchi-juga-bisa-membuat-kita-sehat" target="_blank"><span style="font-weight: 400;">kimchi</span></a><span style="font-weight: 400;">, seperti </span><a href="https://www.alodokter.com/manfaat-lobak-dari-obat-herba-hingga-menjadi-teman-diet" target="_blank"><span style="font-weight: 400;">lobak</span></a><span style="font-weight: 400;">, kubis, dan cabai merah, dapat meningkatkan metabolisme, mencegah lapar berlebihan, serta mempercepat pembakaran kalori dan lemak, sehingga membantu menurunkan berat badan.</span></p>
+<p><span style="font-weight: 400;">Selain itu, berkat kandungan bakteri baik </span><i><span style="font-weight: 400;">Lactobacillus</span></i><span style="font-weight: 400;"> di dalamnya, kimchi juga diketahui dapat meningkatkan sistem kekebalan tubuh, menjaga kesehatan sistem pencernaan, dan mencegah terjadinya infeksi jamur vagina (</span><a href="https://www.alodokter.com/kandidiasis-vaginalis" target="_blank"><span style="font-weight: 400;">kandidiasis vaginalis</span></a><span style="font-weight: 400;">).</span></p>
+<h4><b>10. Ubi</b></h4>
+<p><span style="font-weight: 400;">Berkat kandungan serat dan senyawa diosgenin di dalamnya, </span><a href="https://www.alodokter.com/5-jenis-umbi-umbian-populer-beserta-nutrisi-dan-manfaatnya-bagi-tubuh" target="_blank"><span style="font-weight: 400;">umbi-umbian</span></a><span style="font-weight: 400;"> satu ini juga termasuk dalam makanan sehat untuk diet. Hal ini karena kedua kandungan tersebut dapat memberikan efek kenyang lebih lama dan menekan nafsu makan, sehingga dapat menurunkan berat badan.</span></p>
+<p><span style="font-weight: 400;">Cara menikmati dan mengolah ubi tidaklah sulit, Anda cukup mengukus, merebus, atau memanggang beberapa buah ubi sekaligus kulitnya hingga matang, lalu konsumsilah ubi ketika sudah dingin secara langsung atau dengan makanan lain.</span></p>
+<p><span style="font-weight: 400;">Selain berbagai jenis makanan di atas, Anda juga dapat mengonsumsi makanan dan minuman sehat lainnya, seperti biji-bijian utuh, beras merah, </span><a href="https://www.alodokter.com/alasan-mengonsumsi-roti-gandum-dan-tips-memilihnya" target="_blank"><span style="font-weight: 400;">roti gandum</span></a><span style="font-weight: 400;">, dan susu rendah lemak. </span></p>
+<p><span style="font-weight: 400;">Tak hanya menjalankan pola makan sehat, Anda juga perlu rutin </span><a href="https://www.alodokter.com/pagi-dan-sore-sama-sama-waktu-yang-tepat-untuk-olahraga" target="_blank"><span style="font-weight: 400;">berolahraga</span></a><span style="font-weight: 400;">, setidaknya 30 menit setiap hari atau 150 menit setiap minggu saat melakukan diet. Olahraga dapat meningkatkan metabolisme tubuh dan membakar lebih banyak lemak.</span></p>
+<p><span style="font-weight: 400;">Beragam makanan sehat untuk diet di atas memang dapat membantu Anda menurunkan berat badan. Namun, jika Anda merasa tidak ada perubahan atau memiliki kondisi medis tertentu, konsultasikan ke </span><a href="https://www.alodokter.com/cari-dokter/ahli-gizi" target="_blank"><span style="font-weight: 400;">dokter</span></a><span style="font-weight: 400;"> untuk menentukan jenis diet yang sesuai kondisi Anda.</span></p>
+</body></html>
+
+   </div>
+  </div>
+
+    <!-- /38162042/d_article_inside_below_600x250 -->
+    <div id='div-gpt-ad-1450067495602-0' style='height:250px; width:600px; margin-bottom:36px; text-align: center;' class='adunit'>
+        <script type='text/javascript'>
+                googletag.cmd.push(function() { googletag.pubads().setTargeting('Article', ['diet','nutrisi']); googletag.display('div-gpt-ad-1450067495602-0'); });
+        </script>
+    </div>
+
+    <!-- reviewed by & referensi -->
+    <!--<div class="sources">
+  <div style="padding:5px 0px; border-bottom:solid 1px #ccc;" font-size="14px"> Ditinjau oleh : dr. Robby Firmansyah Murzen </div>
+  <h4 id="trigger-sources">Referensi</h4>
+  <div class="data-sources" style="display:none;">
+    <p>Andarwulan, et al. (2021). Food Consumption Pattern and the Intake of Sugar, Salt, and Fat in the South Jakarta City-Indonesia. Nutrients, 13(4), pp. 1289. 
+<br />National Health Service UK (2022). Live Well. Tips to Help You Lose Weight.
+<br />Victoria State Government Australia (2022). BetterHealth Channel. Protein.
+<br />Harvard Health Publishing Harvard Medical School (2024). Calorie Counting Made Easy.
+<br />Harvard T.H. Chan School of Public Health. Fish: Friend or Foe?
+<br />Cleveland Clinic (2023).  Diet, Food &amp; Fitness. 5 Reasons To Eat More Tofu.
+<br />Cleveland Clinic (2020). Diet, Food &amp; Fitness. 7 Worst Snacks Your Dietitian Would Never Eat.
+<br />Mayo Clinic (2022). Healthy Lifestyle. Whole Grains: Hearty Options for a Healthy Diet.
+<br />McCormack, C. BabyCenter (2023). Is It Safe to Eat Tuna during Pregnancy?
+<br />Drugs (2023). Green Tea.
+<br />Bedosky, L. Everyday Health (2023). 20 Healthy Snack Ideas Under 100 Calories.
+<br />Cherney, K. Everyday Health (2023). 10 Potential Health Benefits of Green Tea Backed by Science.
+<br />Gruenemay, J. Everyday Health. 7 Ways to Speed up Your Metabolism.
+<br />DeSoto, L. Health (2024). 13 Best Vegetables For Weight Loss, According to a Dietitian.
+<br />Kubala, J. Health (2023). 5 Foods That Have a Low Glycemic Index.
+<br />Wartenberg, L. Healthline (2024). 16 of the Best Foods for Your Healthy Weight Journey.
+<br />Leech, J. Healthline (2023). Fiber Can Help You Lose Weight — But Only a Specific Type.
+<br />Snyder, C. Healthline (2023). 9 Surprising Benefits of Kimchi.
+<br />Ajmera, R. Healthline (2021). Why Tempeh Is Incredibly Healthy and Nutritious.
+<br />Ajmera, R. Healthline (2020). Can Dark Chocolate Help You Lose Weight?
+<br />Jacob, D. MedicineNet. What Are the Benefits of Eating Radishes?
+<br />Sruthi, M. MedicineNet (2022). The Cabbage Soup Diet: Does It Work for Weight Loss?
+<br />Sruthi, M. MedicineNet (2022). Which Nut Is the Best for Weight Loss? 6 Nuts.
+<br />Stibich, M. Verywell Fit (2023). Concerned About Mercury? Here Are the Fish to Enjoy and Avoid.
+<br />Pietrangelo, A. Verywell Health (2024). Fruits for Weight Loss: Which Ones Are Best?
+<br />Mitchell, K. WebMD (2024). Health Benefits of Chili, Chili Peppers, and Chili Powder.
+<br />WebMD (2023). Health Benefits of Yams.
+<br />Whitten, C. WebMD (2021). Myths About Snacking.
+<br />Zelman, K. M. WebMD. How to Lose Weight While Eating More Food.</p>
+  </div>
+</div>-->
+
+<div class="date-article">
+<!-- Terakhir diperbarui: 25 September 2024 -->
+  Terakhir diperbarui: 27 Juni 2024
+</div>
+<sources-post
+  doctor-name="dr. Robby Firmansyah Murzen"
+  sources="&quot;\u003cp\u003eAndarwulan, et al. (2021). Food Consumption Pattern and the Intake of Sugar, Salt, and Fat in the South Jakarta City-Indonesia. Nutrients, 13(4), pp. 1289. \n\u003cbr /\u003eNational Health Service UK (2022). Live Well. Tips to Help You Lose Weight.\n\u003cbr /\u003eVictoria State Government Australia (2022). BetterHealth Channel. Protein.\n\u003cbr /\u003eHarvard Health Publishing Harvard Medical School (2024). Calorie Counting Made Easy.\n\u003cbr /\u003eHarvard T.H. Chan School of Public Health. Fish: Friend or Foe?\n\u003cbr /\u003eCleveland Clinic (2023).  Diet, Food \u0026amp; Fitness. 5 Reasons To Eat More Tofu.\n\u003cbr /\u003eCleveland Clinic (2020). Diet, Food \u0026amp; Fitness. 7 Worst Snacks Your Dietitian Would Never Eat.\n\u003cbr /\u003eMayo Clinic (2022). Healthy Lifestyle. Whole Grains: Hearty Options for a Healthy Diet.\n\u003cbr /\u003eMcCormack, C. BabyCenter (2023). Is It Safe to Eat Tuna during Pregnancy?\n\u003cbr /\u003eDrugs (2023). Green Tea.\n\u003cbr /\u003eBedosky, L. Everyday Health (2023). 20 Healthy Snack Ideas Under 100 Calories.\n\u003cbr /\u003eCherney, K. Everyday Health (2023). 10 Potential Health Benefits of Green Tea Backed by Science.\n\u003cbr /\u003eGruenemay, J. Everyday Health. 7 Ways to Speed up Your Metabolism.\n\u003cbr /\u003eDeSoto, L. Health (2024). 13 Best Vegetables For Weight Loss, According to a Dietitian.\n\u003cbr /\u003eKubala, J. Health (2023). 5 Foods That Have a Low Glycemic Index.\n\u003cbr /\u003eWartenberg, L. Healthline (2024). 16 of the Best Foods for Your Healthy Weight Journey.\n\u003cbr /\u003eLeech, J. Healthline (2023). Fiber Can Help You Lose Weight — But Only a Specific Type.\n\u003cbr /\u003eSnyder, C. Healthline (2023). 9 Surprising Benefits of Kimchi.\n\u003cbr /\u003eAjmera, R. Healthline (2021). Why Tempeh Is Incredibly Healthy and Nutritious.\n\u003cbr /\u003eAjmera, R. Healthline (2020). Can Dark Chocolate Help You Lose Weight?\n\u003cbr /\u003eJacob, D. MedicineNet. What Are the Benefits of Eating Radishes?\n\u003cbr /\u003eSruthi, M. MedicineNet (2022). The Cabbage Soup Diet: Does It Work for Weight Loss?\n\u003cbr /\u003eSruthi, M. MedicineNet (2022). Which Nut Is the Best for Weight Loss? 6 Nuts.\n\u003cbr /\u003eStibich, M. Verywell Fit (2023). Concerned About Mercury? Here Are the Fish to Enjoy and Avoid.\n\u003cbr /\u003ePietrangelo, A. Verywell Health (2024). Fruits for Weight Loss: Which Ones Are Best?\n\u003cbr /\u003eMitchell, K. WebMD (2024). Health Benefits of Chili, Chili Peppers, and Chili Powder.\n\u003cbr /\u003eWebMD (2023). Health Benefits of Yams.\n\u003cbr /\u003eWhitten, C. WebMD (2021). Myths About Snacking.\n\u003cbr /\u003eZelman, K. M. WebMD. How to Lose Weight While Eating More Food.\u003c/p\u003e&quot;"
+>
+</sources-post>
+
+
+    <share-button></share-button>
+
+        <related-topic
+    id="relatedTopic"
+    related-items="[{&quot;_id&quot;:&quot;67a45c4586dbe1002706ff10&quot;,&quot;author_image&quot;:&quot;https://res.cloudinary.com/dk0z4ums3/image/upload/w_56,h_56,f_auto/v1599017540/aloweb_assets/default_alodokter_doctor.png&quot;,&quot;avatar_bg_color&quot;:&quot;#A4D0C7&quot;,&quot;doctor_answer&quot;:true,&quot;doctor_image&quot;:&quot;https://res.cloudinary.com/dk0z4ums3/image/upload/w_56,h_56,c_fill,f_auto/v1631152443/dr-nadia-nurotul-fuadah.jpg&quot;,&quot;doctor_name&quot;:&quot;dr. Nadia Nurotul Fuadah&quot;,&quot;excerpt&quot;:&quot;Dokter, saya wanita 34 tahun BB kelebihan 8 kg. segala macam jenis diet udah saya coba, tp saya masih penasaran sama diet IF, itu cara menghitung k...&quot;,&quot;health_analyst&quot;:false,&quot;permalink&quot;:&quot;bagaimana-cara-menghitung-kalori-harian-untuk-diet-64ec74&quot;,&quot;position&quot;:1,&quot;post_id&quot;:&quot;None&quot;,&quot;read_reply&quot;:false,&quot;reply&quot;:&quot;1&quot;,&quot;time_in_words&quot;:&quot;7 Februari 2025, 07:13&quot;,&quot;timestamps&quot;:&quot;Fri, 07 Feb 2025 07:13:55 GMT&quot;,&quot;title&quot;:&quot;Bagaimana cara menghitung kalori harian untuk diet?&quot;,&quot;user_type&quot;:&quot;Health Analyst&quot;,&quot;username&quot;:&quot;Ko***o&quot;},{&quot;_id&quot;:&quot;67a43441204cb600288ba45b&quot;,&quot;author_image&quot;:&quot;https://res.cloudinary.com/dk0z4ums3/image/upload/w_56,h_56,f_auto/v1599017540/aloweb_assets/default_alodokter_doctor.png&quot;,&quot;avatar_bg_color&quot;:&quot;#BFC6F4&quot;,&quot;doctor_answer&quot;:true,&quot;doctor_image&quot;:&quot;https://res.cloudinary.com/dk0z4ums3/image/upload/w_56,h_56,c_fill,f_auto/v1601099858/riza_marlina.jpg&quot;,&quot;doctor_name&quot;:&quot;dr. Riza Marlina&quot;,&quot;excerpt&quot;:&quot;Selamat siang, dokter, perut suami saya buncit, udh mencoba diet dan makan karbo di kurangin juga tapi lemak di perutnya masih terlihat buncit. Ada...&quot;,&quot;health_analyst&quot;:false,&quot;permalink&quot;:&quot;cara-menghilangkan-lemak-di-perut-dengan-cepat&quot;,&quot;position&quot;:2,&quot;post_id&quot;:&quot;None&quot;,&quot;read_reply&quot;:false,&quot;reply&quot;:&quot;1&quot;,&quot;time_in_words&quot;:&quot;6 Februari 2025, 15:56&quot;,&quot;timestamps&quot;:&quot;Thu, 06 Feb 2025 15:56:01 GMT&quot;,&quot;title&quot;:&quot;Cara menghilangkan lemak di perut dengan cepat&quot;,&quot;user_type&quot;:&quot;Health Analyst&quot;,&quot;username&quot;:&quot;Rh***i&quot;},{&quot;_id&quot;:&quot;67a2d5bf06c97300241cd845&quot;,&quot;author_image&quot;:&quot;https://res.cloudinary.com/dk0z4ums3/image/upload/w_56,h_56,f_auto/v1599017540/aloweb_assets/default_alodokter_doctor.png&quot;,&quot;avatar_bg_color&quot;:&quot;#EEC6B3&quot;,&quot;doctor_answer&quot;:true,&quot;doctor_image&quot;:&quot;https://res.cloudinary.com/dk0z4ums3/image/upload/w_56,h_56,c_fill,f_auto/v1601099858/riza_marlina.jpg&quot;,&quot;doctor_name&quot;:&quot;dr. Riza Marlina&quot;,&quot;excerpt&quot;:&quot;Alodokter, dok mau tanya dong mengenai diet tomat, Apakah makan tomat setiap hari bisa menurunkan berat badan? dan harus konsumsi tomat berapa buti...&quot;,&quot;health_analyst&quot;:false,&quot;permalink&quot;:&quot;berapa-banyak-tomat-yang-harus-dimakan-untuk-diet-3-hari-&quot;,&quot;position&quot;:3,&quot;post_id&quot;:&quot;None&quot;,&quot;read_reply&quot;:false,&quot;reply&quot;:&quot;1&quot;,&quot;time_in_words&quot;:&quot;5 Februari 2025, 15:40&quot;,&quot;timestamps&quot;:&quot;Wed, 05 Feb 2025 15:40:40 GMT&quot;,&quot;title&quot;:&quot;Berapa banyak tomat yang harus dimakan untuk diet 3 hari?&quot;,&quot;user_type&quot;:&quot;Health Analyst&quot;,&quot;username&quot;:&quot;Le****o&quot;}]"
+    title-related="Diskusi Terkait"
+    topic-tags="diet"
+    text-more-button="Selanjutnya"
+    with-text="true"
+    post-title="10 Makanan Sehat untuk Diet yang Lezat dan Bergizi"
+    post-id="578c8cc9bede326931a30ee9"
+    avatar-default-color = ''
+>
+</related-topic>
+
+</div>
+<!-- MAIN CONTAINER -->
+<!-- SIDE CONTAINER -->
+<div class="side-container">
+    <!-- DFP-->
+    <!-- /38162042/d_article_sidebar_300x600 -->
+    <div id='div-gpt-ad-1428907644705-1' style='height:600px; width:300px;' class='adunit'>
+        <script type='text/javascript'>
+                googletag.cmd.push(function() { googletag.pubads().setTargeting('Article', ['diet','nutrisi']); googletag.display('div-gpt-ad-1428907644705-1'); });
+        </script>
+    </div>
+    <!-- DFP -->
+    <!-- RELATED POST -->
+        <div class="h2-related-article">Artikel Terkait</div>
+<related-post
+    id="relatedPost"
+    related-items="[{&quot;category&quot;:&quot;Hidup Sehat&quot;,&quot;excerpt&quot;:&quot;Setidaknya ada dua program menurunkan berat badan, yaitu diet cepat dan diet sehat. Penting untuk&quot;,&quot;id&quot;:3794,&quot;permalink&quot;:&quot;diet-cepat-atau-diet-sehat&quot;,&quot;position&quot;:1,&quot;post_image&quot;:&quot;https://res.cloudinary.com/dk0z4ums3/image/upload/w_300,h_166,c_fill/v1513224984/attached_image/diet-cepat-atau-diet-sehat.jpg&quot;,&quot;title&quot;:&quot;Diet Cepat atau Diet Sehat, Mana yang Lebih Baik?&quot;,&quot;category_label&quot;:&quot;hidup-sehat&quot;},{&quot;category&quot;:&quot;Hidup Sehat&quot;,&quot;excerpt&quot;:&quot;Diet golongan darah merupakan pengaturan pola makan menurut jenis golongan darah. Diet ini diklaim dapat&quot;,&quot;id&quot;:18968,&quot;permalink&quot;:&quot;hati-hati-menerapkan-golongan-darah-o-a-b-ab&quot;,&quot;position&quot;:2,&quot;post_image&quot;:&quot;https://res.cloudinary.com/dk0z4ums3/image/upload/w_300,h_166,c_fill/v1547610358/attached_image/hati-hati-menerapkan-golongan-darah-o-a-b-ab.jpg&quot;,&quot;title&quot;:&quot;Diet Golongan Darah dan Cara Tepat Melakukannya&quot;,&quot;category_label&quot;:&quot;hidup-sehat&quot;},{&quot;category&quot;:&quot;Hidup Sehat&quot;,&quot;excerpt&quot;:&quot;Diet detoksifikasi atau diet detoks diklaim baik dilakukan untuk membersihkan tubuh dari racun dan zat-zat&quot;,&quot;id&quot;:74246,&quot;permalink&quot;:&quot;diet-detoksifikasi-perlu-dan-aman-dilakukan&quot;,&quot;position&quot;:3,&quot;post_image&quot;:&quot;https://res.cloudinary.com/dk0z4ums3/image/upload/w_300,h_166,c_fill/v1547455975/attached_image/diet-detoksifikasi-perlu-dan-aman-dilakukan.jpg&quot;,&quot;title&quot;:&quot;Diet Detoksifikasi, Perlu dan Aman Dilakukan?&quot;,&quot;category_label&quot;:&quot;hidup-sehat&quot;},{&quot;category&quot;:&quot;Hidup Sehat&quot;,&quot;excerpt&quot;:&quot;Pertanyaan mengenai mana antara mie instan atau nasi yang membuat cepat gemuk masih banyak bergulir&quot;,&quot;id&quot;:92614,&quot;permalink&quot;:&quot;mie-instan-atau-nasi-mana-yang-lebih-cepat-membuat-gemuk&quot;,&quot;position&quot;:4,&quot;post_image&quot;:&quot;https://res.cloudinary.com/dk0z4ums3/image/upload/w_300,h_166,c_fill/v1630490642/attached_image/mie-instan-atau-nasi-mana-yang-lebih-cepat-membuat-gemuk.jpg&quot;,&quot;title&quot;:&quot;Mie Instan atau Nasi, Mana yang Lebih Cepat Membuat Gemuk?&quot;,&quot;category_label&quot;:&quot;hidup-sehat&quot;},{&quot;category&quot;:&quot;Kesehatan&quot;,&quot;excerpt&quot;:&quot;Perut buncit bisa disebabkan oleh beberapa kebiasaan sehari-hari yang kurang sehat, selain karena faktor usia&quot;,&quot;id&quot;:99261,&quot;permalink&quot;:&quot;tahan-diri-dari-6-hal-yang-membuat-perut-buncit&quot;,&quot;position&quot;:5,&quot;post_image&quot;:&quot;https://res.cloudinary.com/dk0z4ums3/image/upload/w_300,h_166,c_fill/v1609391262/attached_image/tahan-diri-dari-6-hal-yang-membuat-perut-buncit.jpg&quot;,&quot;title&quot;:&quot;Perut Buncit, Inilah 6 Penyebabnya yang Jarang Diketahui&quot;,&quot;category_label&quot;:&quot;kesehatan&quot;}]"
+    url-more-button="/artikel-terkait/diet"
+    see-more="false"
+    post-title="10 Makanan Sehat untuk Diet yang Lezat dan Bergizi"
+    post-id="308061"
+>
+</related-post>
+
+    <!-- RELATED POST -->
+    <!-- RELATED HOSPITAL -->
+    
+    <!-- RELATED HOSPITAL -->
+    <!-- RELATED DOCTOR -->
+        <div class="related-doctor">
+      <div class="h2-related">Dokter Terkait</div>
+    <card-related-doctor
+       href="/cari-dokter/ahli-gizi"
+       image-url="https://res.cloudinary.com/dk0z4ums3/image/upload/w_150,h_150,f_auto,q_auto/v1708587610/image_doctor/dr.-Ayu-Diandra-Sari%2C-MM%2C-M.Gizi%2C-Sp.GK-e9b490d4-a7c5-4d1e-85d2-9d2d2e465afb.png"
+       doctor-id="62f3819341c5ae0e1812c823"
+       doctor-name="dr. Ayu Diandra Sari, MM, M.Gizi, Sp.GK"
+       doctor-speciality="Dokter Gizi"
+       post-title="10 Makanan Sehat untuk Diet yang Lezat dan Bergizi"
+       parent-post-id="578c8cc9bede326931a30ee9"
+            price="300000"
+    >
+    </card-related-doctor>
+    <card-related-doctor
+       href="/cari-dokter/ahli-gizi"
+       image-url="https://res.cloudinary.com/dk0z4ums3/image/upload/w_150,h_150,f_auto,q_auto/v1661416844/image_doctor/photo-lanny-christiawati-spgk-siloamtbsimatupang-9f465243-6acc-4c59-a60b-b49d7c5602eb.jpg"
+       doctor-id="5953526e4eb9d82a8322243d"
+       doctor-name="dr. Lanny Christiawati Salim, M.S., Sp.GK"
+       doctor-speciality="Dokter Gizi"
+       post-title="10 Makanan Sehat untuk Diet yang Lezat dan Bergizi"
+       parent-post-id="578c8cc9bede326931a30ee9"
+            price="300000"
+    >
+    </card-related-doctor>
+    <card-related-doctor
+       href="/cari-dokter/ahli-gizi"
+       image-url="https://res.cloudinary.com/dk0z4ums3/image/upload/w_150,h_150,f_auto,q_auto/v1687744290/image_doctor/dr.-Eka-Maya-Sari%2C-Sp.GK.JPG-83b78c36-3b86-42b2-9fae-3c741a6e6827.jpg"
+       doctor-id="5f1adb79ba034d0d6cb5f4fa"
+       doctor-name="dr. Eka Maya Sari, Sp.GK"
+       doctor-speciality="Dokter Gizi"
+       post-title="10 Makanan Sehat untuk Diet yang Lezat dan Bergizi"
+       parent-post-id="578c8cc9bede326931a30ee9"
+            price="225000"
+    >
+    </card-related-doctor>
+</div>
+
+    <!-- RELATED DOCTOR -->
+    <!-- DFP -->
+    <!-- /38162042/dekstop_article_sidebar_middle_300x350 -->
+    <div id='div-gpt-ad-1441719271128-0' style='height:250px; width:300px;' class='adunit'>
+        <script type='text/javascript'>
+                googletag.cmd.push(function() { googletag.pubads().setTargeting('Article', ['diet','nutrisi']); googletag.display('div-gpt-ad-1441719271128-0'); });
+        </script>
+    </div>
+    <!-- DFP -->
+    <!-- <card-tanya-dokter href="/komunitas/diskusi/penyakit"></card-tanya-dokter> -->
+</div>
+<!-- SIDE CONTAINER -->
+
+<!-- Video Ads on content middle -->
+<script type='text/javascript'>
+  window.addEventListener( 'load', function( event ) {
+    var pc = document.getElementById('postContent')
+    var _p = pc.getElementsByTagName('p')
+    var slot = Math.ceil(_p.length / 2);
+
+    // Ads
+    for(var i = 1; i <= _p.length; i++){
+      if(i == slot){
+        console.log("Load container ads on after <p> "+slot);
+        _p[i].insertAdjacentHTML('afterend','<div id="div-gpt-ad-1483928814775-0" style="height:300px; width:400px;margin:20px auto; text-align: center;"></div>')
+      }
+    }
+
+      // Display DFP Ads
+          googletag.cmd.push(function() { googletag.pubads().setTargeting('Article', ['diet','nutrisi']); googletag.display('div-gpt-ad-1483928814775-0'); });
+    });
+</script>
+
+      <!--Start of Zendesk Chat Script-->
+      <!-- <script type="text/javascript">
+          window.$zopim||(function(d,s){var z=$zopim=function(c){z._.push(c)},$=z.s=
+              d.createElement(s),e=d.getElementsByTagName(s)[0];z.set=function(o){z.set.
+          _.push(o)};z._=[];z.set._=[];$.async=!0;$.setAttribute("charset","utf-8");
+            $.src="https://v2.zopim.com/?4aepw4NXtotJtViqflOXs44VLr4pEjSv";z.t=+new Date;$.
+                type="text/javascript";e.parentNode.insertBefore($,e)})(document,"script");
+    </script> -->
+    <!--End of Zendesk Chat Script-->
+
+            </div>
+        </div>
+
+    </div>
+
+     <!-- HEADER -->
+    
+<footer-view
+  is-show-kemenkes ="{&quot;kemenkes_partnership&quot;:true,&quot;kemenkes_top_bar_desktop&quot;:&quot;https://res.cloudinary.com/dk0z4ums3/image/upload/f_auto,q_auto/v1634020083/aloweb_assets/logo-header.png&quot;,&quot;kemenkes_bottom_banner_desktop&quot;:&quot;https://res.cloudinary.com/dk0z4ums3/image/upload/f_auto,q_auto/v1730097699/setting/1730097698.png&quot;,&quot;kemenkes_top_bar_mobile&quot;:&quot;https://res.cloudinary.com/dk0z4ums3/image/upload/f_auto,q_auto/v1634020083/aloweb_assets/logo-header.png&quot;,&quot;kemenkes_bottom_banner_mobile&quot;:&quot;https://res.cloudinary.com/dk0z4ums3/image/upload/f_auto,q_auto/v1730097809/setting/1730097808.png&quot;}"
+      show-hide-submenu-alo="{&quot;web_show_footer_aloproteksi&quot;:true,&quot;web_show_footer_aloproteksi_corporate&quot;:true,&quot;web_show_footer_hubungikami&quot;:true,&quot;web_show_footer_karier&quot;:true,&quot;web_show_footer_tentangkami&quot;:true,&quot;web_show_footer_timeditorial&quot;:true}"
+      insurance-menu-nav="{&quot;is_display&quot;:false,&quot;title&quot;:&quot;Dapatkan Komisi Referral&quot;,&quot;link&quot;:&quot;https://program.alodokter.com/aloproteksi-komisi-referral&quot;}"
+></footer-view>
+    <!-- HEADER -->
+
+    <!-- Start Ads -->
+    <style>
+	#mainContainer {
+  		position: relative;
+  		width: 400px;
+  		height: 300px;
+      	padding-bottom: 20px;
+		margin: 0 auto;
+	}
+
+	#contentVideo, #adContainer {
+  		position: absolute;
+  		top: 0px;
+  		left: 0px;
+  		width: 400px;
+  		height: 300px;
+	}
+
+	#contentElement {
+  		width: 400px;
+  		height: 300px;
+  		overflow: hidden;
+	}
+</style>
+<script type="text/javascript" src="//imasdk.googleapis.com/js/sdkloader/ima3.js" async="async"></script>
+<script type="text/javascript">
+	// Copyright 2013 Google Inc. All Rights Reserved.
+	// You may study, modify, and use this example for any purpose.
+	// Note that this example is provided "as is", WITHOUT WARRANTY
+	// of any kind either expressed or implied.
+
+	var adsManager;
+	var adsLoader;
+	var adDisplayContainer;
+	var intervalTimer;
+	var videoContent;
+	var typeKey;
+	var remarketingTags = '';
+
+  window.addEventListener( 'load', function( event ) {
+			rmtg = document.querySelector('meta[name="remarketing_tags"]')
+			if(rmtg != null){
+				remarketingTags = rmtg.content.split(' ')
+				// remarketingTags = rmtg.attr('content').split(', ');
+	      // Wire UI element references and UI event listeners
+	      init();
+			}
+  });
+
+	function init() {
+		typeKey = window.GAPageType;
+		// prepare for add slot video on middle article
+		prepareSlotVideo(typeKey);
+
+		// check slot exist
+		videoContent = document.getElementById('contentElement');
+		// already exists slot
+		if (videoContent != null && videoContent.length != 0) {
+			// Create the ad display container.
+			createAdDisplayContainer();
+			// Initialize the container. Must be done via a user action on mobile devices.
+			adDisplayContainer.initialize();
+			videoContent.load();
+			// Create ads loader.
+			adsLoader = new google.ima.AdsLoader(adDisplayContainer);
+			// Listen and respond to ads loaded and error events.
+			adsLoader.addEventListener(
+			  google.ima.AdsManagerLoadedEvent.Type.ADS_MANAGER_LOADED,
+			  onAdsManagerLoaded,
+			  false);
+			adsLoader.addEventListener(
+			  google.ima.AdErrorEvent.Type.AD_ERROR,
+			  onAdError,
+			  false);
+			  requestAds(typeKey);
+		}
+	  }
+
+	function prepareSlotVideo(typeKey) {
+		// Article
+		if (typeKey == 'Article') {
+			// var count = $('.entry-content p').length;
+			var poster = '';
+
+			var pc = document.getElementById('postContent')
+	    var _p = pc.getElementsByTagName('p')
+			var count = _p.length;
+			var slot = Math.ceil(count/2);
+
+			for(var i = 1; i <= _p.length; i++){
+	      if(i == slot){
+					console.log("Load container ads on slot"+slot);
+					if (remarketingTags.includes("betadine1")) {
+						poster = '/assets/betadine-menstruasi-400x300-546cd3128ed2958755c82cd06f0a2aa13df58336edf4a371c322ace88c966919.jpg';
+					} else if (remarketingTags.includes("betadine-hygiene")) {
+						poster = '/assets/betadine-keputihan-400x300-e728bf75b9043033c927e30cd9d7595a3846fe0286c381e5bb30ae390f1318b9.jpg';
+					} else if (remarketingTags.includes("betadine-gargle")) {
+						poster = '/assets/betadine-gargle-400x300-3ddb7a9c4c2baf6ac9c5f6934bd760eca6f5a9ebd9d81c565bd7ce6ee71e8098.jpg';
+					}
+					_p[i].insertAdjacentHTML('afterend','<div id="mainContainer" class="hide"><div id="contentVideo"><video id="contentElement" poster="'+poster+'"></video></div><div id="adContainer"></div>');
+	      }
+	    }
+			/*$('.entry-content p').each(function(i, e) {
+				if(i == slot ){
+					console.log("Load container ads on slot"+slot);
+					if (remarketingTags.includes("betadine1")) {
+						poster = '/assets/betadine-menstruasi-400x300-546cd3128ed2958755c82cd06f0a2aa13df58336edf4a371c322ace88c966919.jpg';
+					} else if (remarketingTags.includes("betadine-hygiene")) {
+						poster = '/assets/betadine-keputihan-400x300-e728bf75b9043033c927e30cd9d7595a3846fe0286c381e5bb30ae390f1318b9.jpg';
+					} else if (remarketingTags.includes("betadine-gargle")) {
+						poster = '/assets/betadine-gargle-400x300-3ddb7a9c4c2baf6ac9c5f6934bd760eca6f5a9ebd9d81c565bd7ce6ee71e8098.jpg';
+					}
+					$('<div id="mainContainer" class="hide"><div id="contentVideo"><video id="contentElement" poster="'+poster+'"></video></div><div id="adContainer"></div>').insertAfter($(e));
+				}
+			});*/
+		}
+	}
+
+	function createAdDisplayContainer() {
+	  // We assume the adContainer is the DOM id of the element that will house
+	  // the ads.
+	  adDisplayContainer =
+	      new google.ima.AdDisplayContainer(
+	          document.getElementById('adContainer'), videoContent);
+	}
+
+	function requestAds(typeKey) {
+		// Request video ads.
+		var adsRequest = new google.ima.AdsRequest();
+		var target = remarketingTags.join();
+		console.log("TARGET : " + target);
+		if (typeKey == 'Article') {
+			adsRequest.adTagUrl = "https://pubads.g.doubleclick.net/gampad/ads?sz=400x300&iu=/38162042/d_article_content_middle_400x300v&impl=s&gdfp_req=1&env=vp&output=vast&unviewed_position_start=1&url=[referrer_url]&description_url=[description_url]&correlator=[timestamp]&cust_params="+typeKey+"%3D"+encodeURIComponent(target);
+		} else if (typeKey == 'Komunitas') {
+			// komunitas
+			adsRequest.adTagUrl = "https://pubads.g.doubleclick.net/gampad/ads?sz=400x300&iu=/38162042/desktop_komunitas_index_video_sidebar_above&impl=s&gdfp_req=1&env=vp&output=vast&unviewed_position_start=1&url=[referrer_url]&description_url=[description_url]&correlator=[timestamp]";
+		} else {
+			// homepage
+			adsRequest.adTagUrl = "https://pubads.g.doubleclick.net/gampad/ads?sz=400x300&iu=/38162042/desktop_homepage_video_sidebar_above&impl=s&gdfp_req=1&env=vp&output=vast&unviewed_position_start=1&url=[referrer_url]&description_url=[description_url]&correlator=[timestamp]";
+ 		}
+		console.log(adsRequest);
+		adsLoader.requestAds(adsRequest);
+	}
+
+	function onAdsManagerLoaded(adsManagerLoadedEvent) {
+	  // Get the ads manager.
+	  var adsRenderingSettings = new google.ima.AdsRenderingSettings();
+	  adsRenderingSettings.restoreCustomPlaybackStateOnAdBreakComplete = true;
+	  // videoContent should be set to the content video element.
+	  adsManager = adsManagerLoadedEvent.getAdsManager(
+	      videoContent, adsRenderingSettings);
+
+	  // Add listeners to the required events.
+	  adsManager.addEventListener(
+	      google.ima.AdErrorEvent.Type.AD_ERROR,
+	      onAdError);
+	  adsManager.addEventListener(
+	      google.ima.AdEvent.Type.CONTENT_PAUSE_REQUESTED,
+	      onContentPauseRequested);
+	  adsManager.addEventListener(
+	      google.ima.AdEvent.Type.CONTENT_RESUME_REQUESTED,
+	      onContentResumeRequested);
+	  adsManager.addEventListener(
+	      google.ima.AdEvent.Type.ALL_ADS_COMPLETED,
+	      onAdEvent);
+
+	  // Listen to any additional events, if necessary.
+	  adsManager.addEventListener(
+	      google.ima.AdEvent.Type.LOADED,
+	      onAdEvent);
+	  adsManager.addEventListener(
+	      google.ima.AdEvent.Type.STARTED,
+	      onAdEvent);
+	  adsManager.addEventListener(
+	      google.ima.AdEvent.Type.COMPLETE,
+	      onAdEvent);
+
+	  try {
+			// Initialize the ads manager. Ad rules playlist will start at this time.
+			//adsManager.init(640, 360, google.ima.ViewMode.NORMAL);
+			// Article
+			if (typeKey == 'General' || typeKey == 'Komunitas') {
+			    adsManager.init(300, 250, google.ima.ViewMode.NORMAL);
+			} else {
+				adsManager.init(400, 300, google.ima.ViewMode.NORMAL);
+			}
+			// Call play to start showing the ad. Single video and overlay ads will
+			// start at this time; the call will be ignored for ad rules.
+			var mainContainer = document.getElementById("mainContainer").classList;
+			// Show Container
+			if (mainContainer.contains("hide")) {
+				mainContainer.remove("hide");
+			}
+			adsManager.start();
+		} catch (adError) {
+			// An error may be thrown if there was a problem with the VAST response.
+			videoContent.play();
+		}
+	}
+
+	function onAdEvent(adEvent) {
+	  // Retrieve the ad from the event. Some events (e.g. ALL_ADS_COMPLETED)
+	  // don't have ad object associated.
+	  var ad = adEvent.getAd();
+	  switch (adEvent.type) {
+	    case google.ima.AdEvent.Type.LOADED:
+	      // This is the first event sent for an ad - it is possible to
+	      // determine whether the ad is a video ad or an overlay.
+	      if (!ad.isLinear()) {
+	        // Position AdDisplayContainer correctly for overlay.
+	        // Use ad.width and ad.height.
+	        videoContent.play();
+	      }
+	      break;
+	    case google.ima.AdEvent.Type.STARTED:
+	      // This event indicates the ad has started - the video player
+	      // can adjust the UI, for example display a pause button and
+	      // remaining time.
+	      if (ad.isLinear()) {
+	        // For a linear ad, a timer can be started to poll for
+	        // the remaining time.
+	        intervalTimer = setInterval(
+	            function() {
+	              var remainingTime = adsManager.getRemainingTime();
+	            },
+	            300); // every 300ms
+	      }
+	      break;
+	    case google.ima.AdEvent.Type.COMPLETE:
+	      // This event indicates the ad has finished - the video player
+	      // can perform appropriate UI actions, such as removing the timer for
+	      // remaining time detection.
+	      if (ad.isLinear()) {
+	        clearInterval(intervalTimer);
+	      }
+				document.getElementById("mainContainer").classList.add('hide')
+        // $("#mainContainer").addClass('hide');
+		  // loop ads video
+	      // requestAds();
+	      break;
+	  }
+	}
+
+	function onAdError(adErrorEvent) {
+	  // Handle the error logging.
+	  console.log(adErrorEvent.getError());
+	  if (adErrorEvent.type == 'adError') {
+			document.getElementById("mainContainer").classList.add('hide')
+		  // $("#mainContainer").addClass('hide');
+	  }
+	  // adsManager.destroy();
+	}
+
+	function onContentPauseRequested() {
+	  videoContent.pause();
+	  // This function is where you should setup UI for showing ads (e.g.
+	  // display ad timer countdown, disable seeking etc.)
+	  // setupUIForAds();
+	}
+
+	function onContentResumeRequested() {
+	  videoContent.play();
+	  // This function is where you should ensure that your UI is ready
+	  // to play content. It is the responsibility of the Publisher to
+	  // implement this function when necessary.
+	  // setupUIForContent();
+
+	}
+
+	// Wire UI element references and UI event listeners
+	// init();
+
+</script>
+
+    <!-- End Ads- ->
+
+    <!-- Polymer 3 -->
+    <script src="/assets/custom-elements-es5-adapter-8c38dd9f2e16de3af85d83b3567ad32138ea58f33ec1412f607f10acf62ae652.js" defer="defer"></script>
+    <script src="/packs/posts-page-b58b3f7cc662ceb941c5.js" defer="defer"></script>
+    <!-- Polymer 3 -->
+
+    <!-- IRON AJAX -->
+    <iron-ajax
+            id="postCounter"
+            auto url="/api/posts/counter"
+            headers='{"Authorization": "Token token=58caa8685c084db79f733f40ebae25f1"}'
+            method="post"
+            params='{ "post_id": "578c8cc9bede326931a30ee9"}'
+            handle-as="json">
+          </iron-ajax>
+    <iron-ajax
+            id="pubsubCounter"
+            auto url="/api/pubsub/counter"
+            method="post"
+            params='{ "post_id": "578c8cc9bede326931a30ee9"}'
+            handle-as="json">
+          </iron-ajax>
+
+    <iron-ajax
+            id="pubsubRecommenderMVP"
+            auto url="https://www.alodokter.com/api/pubsub/recommender_mvp"
+            method="post"
+            params='{"recommendation_id": "7baadb25-96a8-4d10-9c7d-f4a9be8fd134",
+                "post_id": "308061",
+                "post_slug": "makanan-sehat-untuk-diet-yang-lezat-dan-bergizi",
+                "algorithm": "articles_top_ctr",
+                "is_randomized": "false",
+                "related_posts": "3794,diet-cepat-atau-diet-sehat,1,18968,hati-hati-menerapkan-golongan-darah-o-a-b-ab,2,74246,diet-detoksifikasi-perlu-dan-aman-dilakukan,3,92614,mie-instan-atau-nasi-mana-yang-lebih-cepat-membuat-gemuk,4,99261,tahan-diri-dari-6-hal-yang-membuat-perut-buncit,5,1855487,5-menu-sarapan-pagi-untuk-diet-yang-optimal,6"
+            }'
+            handle-as="json">
+          </iron-ajax>
+    <!-- IRON AJAX -->
+
+    <script type='text/javascript'>
+        document.onreadystatechange = function () {
+            if (document.readyState == "complete"){
+                console.log("ready!");
+                // create cookies previous_url
+                document.cookie = "previous_url=" + window.location.pathname+";path=/";
+            }
+
+            /**
+             * Track depth scroll
+             */
+            var currentDepthScroll = 0;
+
+            function trackDepthScroll() {
+
+                var bottom  = window.pageYOffset + window.innerHeight;
+                var height  = document.body.clientHeight;
+                var percent = (bottom/height)*100;
+                var done25 = false;
+                var done50 = false;
+                var done75 = false;
+                var done100 = false;
+
+                if (percent >= 25 && currentDepthScroll < 25 && done25 == false) {
+                    done25 = true;
+                    currentDepthScroll = 25;
+                    console.log("GA Type : "+ window.GAPageType);
+                    console.log('Scroll Depth 25%');
+                    ga('send', 'event', 'Scroll Depth', window.GAPageType, '25%');
+                }
+
+                if (percent >= 50 && currentDepthScroll < 50 && done50 == false) {
+                    done50 = true;
+                    currentDepthScroll = 50;
+                    console.log('Scroll Depth 50%');
+                    ga('send', 'event', 'Scroll Depth', window.GAPageType, '50%');
+                }
+
+                if (percent >= 75 && currentDepthScroll < 75 && done75 == false) {
+                    done75 = true;
+                    currentDepthScroll = 75;
+                    console.log('Scroll Depth 75%');
+                    ga('send', 'event', 'Scroll Depth', window.GAPageType, '75%');
+                }
+
+                if (percent >= 100 && currentDepthScroll < 99 && done100 == false) {
+                    done100 = true;
+                    currentDepthScroll = 100;
+                    console.log('Scroll Depth 100%');
+                    ga('send', 'event', 'Scroll Depth', window.GAPageType, '100%');
+                }
+
+            }
+
+            /**
+            * Tracking view of the article wall
+            */
+            var onceGAParam = false;
+
+            function isInViewport(el) {
+                const rect = el.getBoundingClientRect();
+                return (
+                    rect.top >= 0 &&
+                    rect.left >= 0 &&
+                    rect.bottom <= (window.innerHeight || document.documentElement.clientHeight) &&
+                    rect.right <= (window.innerWidth || document.documentElement.clientWidth)
+                );
+            }
+
+            window.onscroll = function() {
+                trackDepthScroll();
+                
+                const box = document.querySelector('.wall-container');
+                if(box) {
+                    if(!onceGAParam && isInViewport(box)) {
+                        console.log('The Article wall is visible');
+                        ga('send', 'event', 'Article Wall', 'Article Wall View', window.location.href);
+                        onceGAParam = true
+                    }
+                }
+            }
+
+            /**
+             * Tracking click the button in the article wall
+             */
+            const articleWallButton = document.getElementById('buttonGetAlodokter');
+            if (articleWallButton) {
+                articleWallButton.addEventListener('click', e => {
+                    e.stopImmediatePropagation();
+                    ga('send', 'event', 'Article Wall', 'Article Wall Click', window.location.href);
+                });
+            }
+        };
+    </script>
+    <script type='text/javascript'>
+        (function() {
+            function getScript(url,success){
+                var script=document.createElement('script');
+                script.src=url;
+                var head=document.getElementsByTagName('head')[0],
+                    done=false;
+                script.onload=script.onreadystatechange = function(){
+                    if ( !done && (!this.readyState || this.readyState == 'loaded' || this.readyState == 'complete') ) {
+                        done=true;
+                        success();
+                        script.onload = script.onreadystatechange = null;
+                        head.removeChild(script);
+                    }
+                };
+                head.appendChild(script);
+              }
+            //getScript('/assets/application-1e965ee7180075d5489f58ae814fa9ee752f72c8abc42a5da64f911f7cc7b73a.js',function(){});
+        })();
+    </script>
+    
+     <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-52W4MMF"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<script>
+    function sendEventGA4(data) {
+        const metaUserId = document.head.querySelector('meta[name="user_id"][content]') ? document.head.querySelector('meta[name="user_id"][content]').content : ''
+        const contentGroup = localStorage.getItem('content_group')
+        if(dataLayer) {
+            window.dataLayer.push(function() { this.reset(); });
+            if (metaUserId) data["user_id"] = metaUserId
+            if (contentGroup) data["content_group"] = contentGroup // re-add content_group
+            dataLayer.push(data);
+        }
+    }
+
+    function getFromDataLayer(key) {
+        let result = null
+        dataLayer.push(function() { 
+            let value = this.get(key)
+            if (value) {
+                result = value;
+            }
+        })
+        return result
+    }
+</script>
+</body>
+</html>
